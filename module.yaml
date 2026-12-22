@@ -1,6 +1,6 @@
 schemaVersion: 1
 id: ones_video_ringback
-name: HyperOS 4 视频彩铃关闭
+name: HyperOS-NoVideoRingback
 summary: 使用小米电话服务关闭拨号等待时的视频彩铃。安装时检查接口，无需 LSPosed。
 description: README.md
 tags: [hyperos, telephony]
