@@ -14,8 +14,8 @@
 
 ## 安装与验证
 
-1. 下载 Releases 中的 HyperOS-NoVideoRingback-v0.4.0.zip。
-2. 在 KernelSU 管理器中从本地安装，重启并等待约 30 秒。
+1. 下载 Releases 中的 HyperOS-NoVideoRingback-v0.4.1.zip。
+2. 在 KernelSU 管理器中从本地安装，重启。系统启动完成后 5 秒首次执行。失败时先等 8 秒再试，如仍失败，等 12 秒做最后一次尝试。成功后立即退出。
 3. 拨打之前会播放视频的号码。若仍播放，点击模块的操作按钮查看上次结果并重新应用。
 
 模块用 app_process 调用 miui.radio.extphone 的 IMiuiTelephony.setCrbtDisable(true)，随后检查全局设置 button_crbt_mode。返回码 0 且开关为 0 表示系统接受了设置，实际效果以拨号为准。模块不常驻，系统重置开关后可手动重试。

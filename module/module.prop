@@ -1,6 +1,6 @@
 id=ones_video_ringback
 name=HyperOS 4 视频彩铃关闭
-version=0.4.0
-versionCode=5
+version=0.4.1
+versionCode=6
 author=Ones
 description=通过小米电话服务关闭拨号等待时的视频彩铃。重启后自动应用，点击操作查看结果并重试。停用或卸载不会自动开启。

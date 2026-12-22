@@ -6,4 +6,4 @@ for f in boot-completed action restore; do
 done
 ui_print "安装前检查小米视频彩铃接口"
 CLASSPATH="$MODPATH/classes.dex" timeout 20 /system/bin/app_process /system/bin MiCrbt probe || abort "未能访问匹配的小米电话接口，请检查系统和电话服务"
-ui_print "重启后约 30 秒应用。点操作可重试。卸载不会自动重新开启。"
+ui_print "系统启动完成后 5 秒首次执行，失败时最多重试两次。点操作可重试。卸载不会自动重新开启。"
